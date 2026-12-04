@@ -33,3 +33,4 @@ Write-Host "Done. In 1-2 minutes the books are live at:" -ForegroundColor Green
 Write-Host "  https://riwaqqatar.github.io/books/"
 Write-Host "  https://riwaqqatar.github.io/books/saud/"
 Write-Host "  https://riwaqqatar.github.io/books/bayyadti/"
+Write-Host "  https://riwaqqatar.github.io/books/lulwa/"
